@@ -149,8 +149,7 @@ Add a Device Reports table with timestamps to build compliance trends over time.
 Detect persistent violations (same control failing in several consecutive reports) and tampering (a control changing from pass to fail).
 Add a remediation log and a detect-to-fix time metric.
 Add drill-through pages per device.
-Example :- https://github.com/saifsince2004/Endpoint-Compliance-Dashboard/blob/main/Dashboard%20Snapshot.png
 Connect to a live source (Intune / SQL) with scheduled refresh.
 👤 Author
-
 Saif Ahmad Ansari · GitHub · LinkedIn
+Example :- Example :- https://github.com/saifsince2004/Endpoint-Compliance-Dashboard/blob/main/Dashboard%20Snapshot.png
