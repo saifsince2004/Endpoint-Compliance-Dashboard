@@ -151,5 +151,5 @@ Add a remediation log and a detect-to-fix time metric.
 Add drill-through pages per device.
 Connect to a live source (Intune / SQL) with scheduled refresh.
 👤 Author
-Saif Ahmad Ansari · GitHub · LinkedIn
-Example :- Example :- https://github.com/saifsince2004/Endpoint-Compliance-Dashboard/blob/main/Dashboard%20Snapshot.png
+Saif Ahmad Ansari
+Example :- https://github.com/saifsince2004/Endpoint-Compliance-Dashboard/blob/main/Dashboard%20Snapshot.png
