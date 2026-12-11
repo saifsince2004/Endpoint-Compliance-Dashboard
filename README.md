@@ -144,14 +144,12 @@ git clone https://github.com/<your-username>/endpoint-compliance-dashboard.git
 Open powerbi/Endpoint_Compliance_Dashboard.pbix in Power BI Desktop.
 If the data does not load, go to Home → Transform data → Data source settings and point the source to data/PowerBI_Endpoint_Compliance_Dataset.xlsx on your machine.
 Click Refresh.
-
-To build it from scratch, follow docs/PowerBI_Endpoint_Compliance_Build_Guide.md and import theme/Endpoint_Compliance_Theme.json via View → Themes → Browse for themes.
-
 🔮 Future improvements
 Add a Device Reports table with timestamps to build compliance trends over time.
 Detect persistent violations (same control failing in several consecutive reports) and tampering (a control changing from pass to fail).
 Add a remediation log and a detect-to-fix time metric.
 Add drill-through pages per device.
+Example :- https://github.com/saifsince2004/Endpoint-Compliance-Dashboard/blob/main/Dashboard%20Snapshot.png
 Connect to a live source (Intune / SQL) with scheduled refresh.
 👤 Author
 
